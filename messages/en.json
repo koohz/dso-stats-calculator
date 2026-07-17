@@ -1,0 +1,110 @@
+{
+  "builder": {
+    "character": {
+      "classes": {
+        "dragonknight": "Dragon Knight",
+        "ranger": "Ranger",
+        "dwarf": "Dwarf",
+        "mage": "Mage"
+      }
+    },
+    "equipment": {
+      "showAbsoluteAndRelativeStats": "Show absolute and relative values",
+      "slots": {
+        "amulet": "Amulet",
+        "cloak": "Cloak",
+        "belt": "Belt",
+        "ring1": "Ring One",
+        "ring2": "Ring Two",
+        "adornment": "Adornment",
+        "weapon": "Weapon",
+        "helmet": "Helmet",
+        "pauldrons": "Pauldrons",
+        "armor": "Armor",
+        "gloves": "Gloves",
+        "boots": "Boots"
+      },
+      "sections": {
+        "base": {
+          "title": "{count, plural, one {Base Value} other {Base Values}}",
+          "description": "Fixed stats provided by the item. They directly affect the final attributes.",
+          "empty": "No base values added yet...",
+          "add": "Add Base Value"
+        },
+        "gems": {
+          "title": "{count, plural, one {Gem} other {Gems}}",
+          "description": "Fixed bonuses added based on gem type and tier.",
+          "empty": "No gems added yet...",
+          "add": "Add Gem"
+        },
+        "enchantments": {
+          "title": "{count, plural, one {Enchantment} other {Enchantments}}",
+          "description": "Percentage-based bonuses that increase the item’s absolute stats.",
+          "empty": "No enchantments added yet...",
+          "add": "Add Enchantment"
+        },
+        "uniqueValues": {
+          "title": "{count, plural, one {Unique Value} other {Unique Values}}",
+          "description": "Unique item effects that grant special bonuses to the item or to the character’s overall stats. They can be flat or percentage-based.",
+          "empty": "No unique values added yet...",
+          "add": "Add Unique Value"
+        }
+      },
+      "itemStatPreviewDescription": "Displays all calculated stats for this equipment slot, including base values, enchantments, gems and unique modifiers."
+    },
+    "enchantments": {
+      "damage": "Damage",
+      "criticalValue": "Critical Value",
+      "attackSpeed": "Attacks per Second",
+      "healthPoints": "Health",
+      "blockValue": "Block Value",
+      "armorValue": "Armor Value",
+      "movementSpeed": "Movement Speed",
+      "allResistance": "All Resistances",
+      "iceResistance": "Ice Resistances",
+      "fireResistance": "Fire Resistances",
+      "poisonResistance": "Poison Resistances",
+      "lightningResistance": "Lightning Resistances",
+      "andermagicResistance": "Andermagic Resistances",
+      "absolute": "Absolute",
+      "relative": "Relative"
+    },
+    "gems": {
+      "opal": "Opal",
+      "types": {
+        "ruby": "Ruby",
+        "onyx": "Onyx",
+        "zircon": "Zircon",
+        "rhodolite": "Rhodolite",
+        "amethyst": "Amethyst",
+        "cyanite": "Cyanite",
+        "emerald": "Emerald",
+        "diamond": "Diamond",
+        "iceDiamond": "Ice Diamond",
+        "fireDiamond": "Fire Diamond",
+        "poisonDiamond": "Poison Diamond",
+        "lightningDiamond": "Lightning Diamond",
+        "andermagicDiamond": "Andermagic Diamond"
+      },
+      "tiers": {
+        "exquisiteImperial": "Exquisite Imperial",
+        "brilliantImperial": "Brilliant Imperial",
+        "refinedImperial": "Refined Imperial",
+        "imperial": "Imperial",
+        "exquisiteTrapezoid": "Exquisite Trapezoid",
+        "brilliantTrapezoid": "Brilliant Trapezoid",
+        "refinedTrapezoid": "Refined Trapezoid",
+        "trapezoid": "Trapezoid",
+        "royal": "Royal",
+        "sacred": "Sacred",
+        "flawless": "Flawless",
+        "radiant": "Radiant",
+        "polished": "Polished",
+        "default": "{type}",
+        "simple": "Simple",
+        "splintered": "Splintered",
+        "flawed": "Flawed"
+      }
+    }
+  }
+}
